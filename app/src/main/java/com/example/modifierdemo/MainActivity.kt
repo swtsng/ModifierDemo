@@ -75,15 +75,7 @@ fun DemoScreen(modifier: Modifier = Modifier) {
             Modifier
                 .padding(16.dp)
                 .width(270.dp)
-                .height(200.dp)
                 .clip(shape = RoundedCornerShape(30.dp))
-                .border(3.dp, Color.Blue, RoundedCornerShape(30.dp))
-                .rotate(0f)
-                .scale(0.9f)
-                .background(Color.Yellow)
-                .offset(x = 0.dp, y = 0.dp)
-                .rotate(0f)
-                .clip(CircleShape)
         )
     }
 }
