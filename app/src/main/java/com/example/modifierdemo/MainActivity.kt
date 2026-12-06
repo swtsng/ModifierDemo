@@ -68,7 +68,13 @@ fun DemoScreen(modifier: Modifier = Modifier) {
         )
         Spacer(Modifier.height(16.dp))
 
-        CustomImage(R.drawable.vacation)
+        CustomImage(
+            R.drawable.vacation,
+            Modifier
+                .padding(16.dp)
+                .width(270.dp)
+                .clip(shape = RoundedCornerShape(30.dp))
+        )
     }
 }
 
@@ -79,6 +85,7 @@ fun CustomImage(
     ) {
     Image(
         painter = painterResource(image),
-        contentDescription = null
+        contentDescription = null,
+        modifier = modifier
     )
 }
